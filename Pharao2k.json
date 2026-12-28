@@ -3,26 +3,26 @@
   "payloads": [
     {
       "name": "kstuff-ng-p2k",
-      "filename": "kstuff-ng-p2k-1.06.1.elf",
-      "url": "https://github.com",
+      "filename": "kstuff.elf",
+      "url": "[DOMAINE]/Pharaoh2k/kstuff-ng-p2k/releases/latest/download/kstuff.elf",
       "description": "Unified FPKG & FSELF support for PS5 FW 1.00–14.42",
-      "version": "v1.06-p2k.1",
+      "version": "v1.06-p2k.2",
       "checksum": ""
     },
     {
       "name": "ps5debug-NG",
       "filename": "ps5debug-NG.elf",
-      "url": "https://github.com",
+      "url": "[DOMAINE]/Pharaoh2k/ps5debug-NG/releases/latest/download/ps5debug-NG.elf",
       "description": "PS5 debugger payload supporting FW up to 14.42",
-      "version": "1.3.3",
+      "version": "1.3.5",
       "checksum": ""
     },
     {
       "name": "ps4debug-NG",
-      "filename": "ps4debug.bin",
-      "url": "https://github.com",
+      "filename": "ps4debug-ng.bin",
+      "url": "[DOMAINE]/Pharaoh2k/ps4debug-NG/releases/latest/download/ps4debug-ng.bin",
       "description": "PS4 debugger payload supporting FW 5.05–14.05",
-      "version": "latest",
+      "version": "1.3.5",
       "checksum": ""
     }
   ]
